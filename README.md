@@ -1,6 +1,6 @@
 # Retro Video Game Trivia
 
-A command-line trivia game testing knowledge of classic video games, built with Node.js.
+A command-line trivia game using questions based on classic video games. Built as practice for writing JavaScript
 
 ## How to Run
 
