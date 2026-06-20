@@ -5,6 +5,6 @@ const gameState = {
     totalQuestions: 0, 
   }, 
   history: [], //logging previous games
-}; 
+} 
 
-export default gameState;
+export default gameState

@@ -1,4 +1,4 @@
-import chalk from "chalk";
+import chalk from "chalk"
 
 const trivia = [
   {
@@ -51,7 +51,6 @@ const trivia = [
     choices: ["Moogles", "Behemoths", "Chocobos", "Tonberry"],
     answer: "Chocobos"
   }
-];
+]
 
-
-export default trivia;
+export default trivia
